@@ -25,7 +25,7 @@ url: "https://fintlabs.github.io"
 baseurl: "/fint-kontroll-docs"
 favicon_ico: "/assets/favicon.png"
 
-theme: just-the-docs
+remote_theme: just-the-docs/just-the-docs
 lang: nb-NO
 color_scheme: light
 
@@ -66,6 +66,7 @@ callouts:
 
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
 
 # Exclude from processing.
 # The following items will not be processed, by default.

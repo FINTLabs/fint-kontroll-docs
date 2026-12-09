@@ -1,9 +1,17 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
+layout: default
+title: Hjem
+nav_order: 1
 ---
 
-# Overskrift i index.markdown #
-# Halla Balla! #
+# FINT dokumentasjon
+
+Teknisk dokumentasjon for tjenestene FINT Kontroll og FINT Flyt.
+
+## Tjenester
+
+- [FINT Kontroll](kontroll/)
+- [FINT Flyt](flyt/)
+
+{: .note }
+Velg en tjeneste for å se veiledninger, arkitektur og driftsinformasjon.

@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Novari dokumentasjon
+title: Novari Docs
 description: Teknisk dokumentasjon for FINT Kontroll og andre tjenester
 
 url: "https://fintlabs.github.io"

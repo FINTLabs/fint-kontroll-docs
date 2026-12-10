@@ -102,3 +102,50 @@ pre {
 .main-content footer {
   color: var(--novari-muted-text);
 }
+
+/* Service cards on the front page. */
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.service-card {
+  display: flex;
+  min-height: 12rem;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  color: var(--novari-text);
+  background-color: var(--novari-content-background);
+  border: 1px solid var(--novari-border);
+  border-radius: 0.35rem;
+  box-shadow: 0 1px 2px rgb(31 41 51 / 8%);
+  text-decoration: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.service-card:hover,
+.service-card:focus {
+  color: var(--novari-text);
+  border-color: var(--novari-primary);
+  box-shadow: 0 6px 16px rgb(31 41 51 / 14%);
+  transform: translateY(-2px);
+}
+
+.service-card__title {
+  color: var(--novari-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.service-card__description {
+  color: var(--novari-muted-text);
+}
+
+.service-card__link {
+  margin-top: auto;
+  color: var(--novari-primary);
+  font-weight: 600;
+}

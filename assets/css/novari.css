@@ -1,0 +1,104 @@
+/*
+ * Novari design overrides for Just the Docs.
+ *
+ * Change the values in :root to update the colour palette. The rules below
+ * apply the palette to the most common theme components.
+ */
+:root {
+  --novari-page-background: #ffffff;
+  --novari-content-background: #ffffff;
+  --novari-sidebar-background: #f1f5f9;
+  --novari-header-background: #ffffff;
+  --novari-text: #1f2933;
+  --novari-muted-text: #52606d;
+  --novari-border: #d1d5db;
+  --novari-primary: #005ea8;
+  --novari-primary-hover: #004b87;
+  --novari-code-background: #f6f8fa;
+  --novari-callout-background: #eef4f8;
+}
+
+/* Whole page and document content. */
+body,
+.main,
+.main-content {
+  background-color: var(--novari-page-background);
+  color: var(--novari-text);
+}
+
+/* Left navigation. */
+.side-bar,
+.site-header,
+.site-nav {
+  background-color: var(--novari-sidebar-background);
+}
+
+.site-title,
+.nav-list-link,
+.site-button {
+  color: var(--novari-text);
+}
+
+.nav-list-link:hover,
+.nav-list-link.active,
+.site-title:hover {
+  color: var(--novari-primary);
+}
+
+/* Header, search and auxiliary links. */
+.main-header {
+  background-color: var(--novari-header-background);
+  border-bottom-color: var(--novari-border);
+}
+
+.search-input,
+.search-results,
+.aux-nav .site-button {
+  background-color: var(--novari-content-background);
+  border-color: var(--novari-border);
+}
+
+/* Links, buttons and focus indicator. */
+a {
+  color: var(--novari-primary);
+}
+
+a:hover,
+a:focus {
+  color: var(--novari-primary-hover);
+}
+
+.btn-primary,
+.site-button:hover {
+  background-color: var(--novari-primary);
+  color: #ffffff;
+}
+
+*:focus-visible {
+  outline: 3px solid var(--novari-primary);
+  outline-offset: 2px;
+}
+
+/* Content elements. */
+hr,
+table,
+th,
+td {
+  border-color: var(--novari-border);
+}
+
+code,
+pre {
+  background-color: var(--novari-code-background);
+}
+
+.note,
+.highlight,
+.callout {
+  background-color: var(--novari-callout-background);
+}
+
+.site-footer,
+.main-content footer {
+  color: var(--novari-muted-text);
+}

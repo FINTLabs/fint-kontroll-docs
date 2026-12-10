@@ -6,7 +6,7 @@ nav_order: 1
 
 # FINT dokumentasjon
 
-Teknisk dokumentasjon for tjenestene FINT Kontroll og FINT Flyt.
+Teknisk dokumentasjon for tjenestene FINT Kontroll og andre tjenester.
 
 ## Tjenester
 

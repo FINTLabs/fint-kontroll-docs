@@ -11,7 +11,7 @@ Teknisk dokumentasjon for tjenestene FINT Kontroll og FINT Flyt.
 ## Tjenester
 
 - [FINT Kontroll](kontroll/)
-- [FINT Flyt](flyt/)
+- [Tjeneste 2](tjeneste2/)
 
 {: .note }
 Velg en tjeneste for å se veiledninger, arkitektur og driftsinformasjon.

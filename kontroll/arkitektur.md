@@ -7,4 +7,5 @@ nav_order: 2
 
 # Arkitektur
 
-Beskriv komponenter, integrasjoner og dataflyt for FINT Kontroll her.
+
+![Oversikt over Fint Kontroll Arkitektur]({{ '/kontroll/images/FINT-Kontroll-oversikt-Arkitektur.png' | relative_url }})
